@@ -9,7 +9,7 @@ body {
   font-family: Arial, sans-serif;
   line-height: 1.6;
   background-color: #eef6ff;
-  color: #1f4e79;
+  color: #6948dd;
 }
 
 nav {
@@ -86,7 +86,7 @@ button:hover {
 .noticia .resumen {
   font-size: 18px;
   font-weight: bold;
-  border-left: 4px solid #1f4e79;
+  border-left: 4px solid #721f79;
   padding-left: 12px;
   margin: 16px 0;
 }
